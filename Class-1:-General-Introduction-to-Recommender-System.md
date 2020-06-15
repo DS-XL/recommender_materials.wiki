@@ -2,7 +2,7 @@
 ***
 
 # What you should do before the class
-Please read the blog post below:
+Please read this blog post:
 ["Comprehensive Guide to build a Recommendation Engine from scratch"](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-recommendation-engine-python/)
 
 ***
