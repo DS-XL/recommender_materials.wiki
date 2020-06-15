@@ -2,7 +2,7 @@
 
 ***
 # What you should do before the class
-* Please read the below materials
+1. Please read the below materials
 
 [Spark AL sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
 
@@ -13,6 +13,10 @@
 [Algorithmic Acceleration of Parallel ALS for Collaborative Filtering: Speeding up Distributed Big Data Recommendation in Spark](https://arxiv.org/abs/1508.03110)
 
 [Large-Scale Parallel Collaborative Filtering for the Netflix Prize](https://endymecy.gitbooks.io/spark-ml-source-analysis/content/%E6%8E%A8%E8%8D%90/papers/Large-scale%20Parallel%20Collaborative%20Filtering%20the%20Netflix%20Prize.pdf)
+
+2. Please prepare the answers to the questions in the next session. 
+Please use slides to convey your ideas when answering the questions. 
+you can find the slides template at the [home page](https://github.com/DS-XL/recommender_materials/wiki/Recommender-Home-Page)
 
 ***
 # Please present the answer to the below questions
