@@ -1,5 +1,4 @@
 
-***
 
 ***
 # What you should do before the class
@@ -18,7 +17,7 @@
 ***
 # Please present the answer to the below questions
 * What is ALS? Is it different from the common CFMF? (10 minutes)
-* What's the difference between implicit and explicit data? How is Spark ALS treating then differently? (10 minutes)
+* What's the difference between implicit and explicit data? How is Spark ALS treating them differently? (10 minutes)
 * What is cold start problem in recommendation engine? How can you deal with it? (10 minutes)
 * what are the major functions of the spark ALS API? (10 minutes)
 
