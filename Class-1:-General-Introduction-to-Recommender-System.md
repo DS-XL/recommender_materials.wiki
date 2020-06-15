@@ -1,11 +1,15 @@
-# High-level introduction to the recommendation engine
-["Comprehensive Guide to build a Recommendation Engine from scratch"](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-recommendation-engine-python/)
 
 ***
 
+# What you should do before the class
+Please read the blog post below:
+["Comprehensive Guide to build a Recommendation Engine from scratch"](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-recommendation-engine-python/)
+
+***
+# High-level introduction to the recommendation engine
 Please read the above blog post before the first class. Explain the below concepts:
 
-* What is the purpose of recommendation engine? (5 minutes)
+* What is the purpose of the recommendation engine? (5 minutes)
 * What is content-based filtering? (5 minutes)
 * What is collaborative filtering? (5 minutes)
 * Why is popularity important in recommendation engines? (5 minutes)
