@@ -5,9 +5,13 @@
 # What you should do before the class
 * Please read the below materials
 [Spark AL sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
+
 [Spark CFMF documentation ](https://spark.apache.org/docs/2.2.0/ml-collaborative-filtering.html)
+
 [Matrix factorization techniques for recommender systems](https://datajobs.com/data-science-repo/Recommender-Systems-[Netflix].pdf)
+
 [Algorithmic Acceleration of Parallel ALS for Collaborative Filtering: Speeding up Distributed Big Data Recommendation in Spark](https://arxiv.org/abs/1508.03110)
+
 [Large-Scale Parallel Collaborative Filtering for the Netflix Prize](https://endymecy.gitbooks.io/spark-ml-source-analysis/content/%E6%8E%A8%E8%8D%90/papers/Large-scale%20Parallel%20Collaborative%20Filtering%20the%20Netflix%20Prize.pdf)
 
 ***
