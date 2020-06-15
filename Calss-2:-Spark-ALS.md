@@ -2,11 +2,26 @@
 ***
 
 ***
-
 # What you should do before the class
-
+* Please read the below materials
+[Spark AL sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
+[Spark CFMF documentation ](https://spark.apache.org/docs/2.2.0/ml-collaborative-filtering.html)
+[Matrix factorization techniques for recommender systems](https://datajobs.com/data-science-repo/Recommender-Systems-[Netflix].pdf)
+[Algorithmic Acceleration of Parallel ALS for Collaborative Filtering: Speeding up Distributed Big Data Recommendation in Spark](https://arxiv.org/abs/1508.03110)
+[Large-Scale Parallel Collaborative Filtering for the Netflix Prize](https://endymecy.gitbooks.io/spark-ml-source-analysis/content/%E6%8E%A8%E8%8D%90/papers/Large-scale%20Parallel%20Collaborative%20Filtering%20the%20Netflix%20Prize.pdf)
 
 ***
-# High-level introduction to the recommendation engine
+# Please present the answer to the below questions
+* What is ALS? Is it different from the common CFMF? (10 minutes)
+* What's the difference between implicit and explicit data? How is Spark ALS treating then differently? (10 minutes)
+* What is cold start problem in recommendation engine? How can you deal with it? (10 minutes)
+* what are the major functions of the spark ALS API? (10 minutes)
+
+***
+# Spark installation
+[Install on mac](https://www.freecodecamp.org/news/installing-scala-and-apache-spark-on-mac-os-837ae57d283f/)
+[Install on windows](https://www.knowledgehut.com/blog/big-data/how-to-install-apache-spark-on-windows)
+[Install on linux](https://www.tutorialspoint.com/apache_spark/apache_spark_installation.htm)
+
 
 
