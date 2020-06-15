@@ -3,7 +3,9 @@
 
 # What you should do before the class
 1. Please read this blog post:
+
 ["Comprehensive Guide to build a Recommendation Engine from scratch"](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-recommendation-engine-python/)
+
 2. Please prepare the answers to the questions in the next session. 
 Please use slides to convey your ideas when answering the above questions. 
 you can find the slides template at the [home page](https://github.com/DS-XL/recommender_materials/wiki/Recommender-Home-Page)
