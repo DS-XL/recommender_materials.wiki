@@ -25,7 +25,9 @@
 ***
 # Spark installation
 [Install on mac](https://www.freecodecamp.org/news/installing-scala-and-apache-spark-on-mac-os-837ae57d283f/)
+
 [Install on windows](https://www.knowledgehut.com/blog/big-data/how-to-install-apache-spark-on-windows)
+
 [Install on linux](https://www.tutorialspoint.com/apache_spark/apache_spark_installation.htm)
 
 
