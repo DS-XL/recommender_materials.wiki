@@ -19,3 +19,4 @@ Please read the above blog post before the first class. Explain the below concep
 * What are the typical evaluation metrics? (10 minutes)
 
 Please use slides to convey your ideas when answering the above questions. 
+you can find the slides template at the [home page](https://github.com/DS-XL/recommender_materials/wiki/Recommender-Home-Page)
