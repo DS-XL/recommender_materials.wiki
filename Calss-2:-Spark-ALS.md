@@ -33,5 +33,5 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 
 [Install on linux](https://www.tutorialspoint.com/apache_spark/apache_spark_installation.htm)
 
-
+[Install on Azure Notebook](https://github.com/microsoft/recommenders)
 
