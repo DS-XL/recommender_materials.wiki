@@ -14,12 +14,12 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 # High-level introduction to the recommendation engine
 Please read the above blog post before the first class. Explain the below concepts:
 
-* What is the purpose of the recommendation engine? (5 minutes)
-* What is content-based filtering? (5 minutes)
-* What is collaborative filtering? (5 minutes)
-* Why is popularity important in recommendation engines? (5 minutes)
-* What is matrix factorization? (5 minutes)
-* How to use matrix factorization in recommendation engine? (5 minutes)
-* Why evaluation of recommendation engine is tricky? (5 minutes)
-* What are the typical evaluation metrics? (10 minutes)
+* Q1: What is the purpose of the recommendation engine? (5 minutes)
+* Q2: What is content-based filtering? (5 minutes)
+* Q3: What is collaborative filtering? (5 minutes)
+* Q4: Why is popularity important in recommendation engines? (5 minutes)
+* Q5: What is matrix factorization? (5 minutes)
+* Q6: How to use matrix factorization in recommendation engine? (5 minutes)
+* Q7: Why evaluation of recommendation engine is tricky? (5 minutes)
+* Q8: What are the typical evaluation metrics? (10 minutes)
 
