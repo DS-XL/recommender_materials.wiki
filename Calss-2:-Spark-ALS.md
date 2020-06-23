@@ -35,3 +35,5 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 
 [Install on Azure Notebook](https://github.com/microsoft/recommenders)
 
+# Set up spark in jupyter notebook
+[pyspark in jupyter](https://www.sicara.ai/blog/2017-05-02-get-started-pyspark-jupyter-notebook-3-minutes)
