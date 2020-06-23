@@ -37,4 +37,5 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 
 # Set up spark in jupyter notebook
 [pyspark in jupyter](https://www.sicara.ai/blog/2017-05-02-get-started-pyspark-jupyter-notebook-3-minutes)
+
 [Create conda environment kernel in jupyter notebook](https://github.com/DS-XL/AI_products_common_practices/wiki/Create-conda-environment-kernel-in-jupyter-notebook)
