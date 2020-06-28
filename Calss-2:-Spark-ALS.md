@@ -20,11 +20,11 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 
 ***
 # Please present the answer to the below questions
-1. What is ALS? Is it different from the common CFMF? (10 minutes)
+1. How is ALS differ from the common CFMF? (10 minutes)
 1. What's the difference between implicit and explicit data? How is Spark ALS treating them differently? (10 minutes)
 1. What is cold start problem in recommendation engine? How can you deal with it? (10 minutes)
 1. what are the major functions of the spark ALS API? (10 minutes)
-1. One thing worth mentioning about spark ALS that is not included in the above questions. (5 minutes x 4)
+1. One noteworthy point about spark ALS not included in the above questions. (5 minutes x 4)
 
 ***
 # Spark installation
