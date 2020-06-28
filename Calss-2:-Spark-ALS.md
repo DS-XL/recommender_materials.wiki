@@ -4,7 +4,7 @@
 # What you should do before the class
 1. Please read the below materials
 
-[Spark AL sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
+[Spark ALS sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
 
 [Spark CFMF documentation ](https://spark.apache.org/docs/2.2.0/ml-collaborative-filtering.html)
 
