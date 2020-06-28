@@ -34,6 +34,8 @@ Please read the above blog post before the first class. Explain the below concep
 1. Please come up with a toy example and hand calculates evaluation metrics. 
 1. Code collaborative filtering from scratch. How can you use it for content-based filtering?
 1. How exactly is the below calculated? ![image](https://user-images.githubusercontent.com/66924446/85938111-9245a400-b8cf-11ea-9efd-b836181f79d5.png)
+1. Interesting. This is actually not a very common way of calculating the result. Can you think about why? ![image](https://user-images.githubusercontent.com/66924446/85938231-fe74d780-b8d0-11ea-9d62-ef9d672f3ee9.png)
+
 
 
 ***
