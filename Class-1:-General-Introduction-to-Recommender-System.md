@@ -46,5 +46,4 @@ Please read the above blog post before the first class. Explain the below concep
 > * [Recommender Systems with Python— Part II: Collaborative Filtering (K-Nearest Neighbors Algorithm)](https://heartbeat.fritz.ai/recommender-systems-with-python-part-ii-collaborative-filtering-k-nearest-neighbors-algorithm-c8dcd5fd89b2)
 > * [Recommender Systems with Python — Part III: Collaborative Filtering (Singular Value Decomposition)](https://heartbeat.fritz.ai/recommender-systems-with-python-part-iii-collaborative-filtering-singular-value-decomposition-5b5dcb3f242b)
 
-
 1. How to calculate cosine similarity: [Cosine Similarity between 2 Number Lists](https://stackoverflow.com/questions/18424228/cosine-similarity-between-2-number-lists)
