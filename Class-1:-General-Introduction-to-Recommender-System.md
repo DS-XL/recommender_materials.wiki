@@ -23,3 +23,13 @@ Please read the above blog post before the first class. Explain the below concep
 * Q7: Why evaluation of recommendation engine is tricky? (5 minutes)
 * Q8: What are the typical evaluation metrics? (10 minutes)
 
+
+***
+# Additional discussion points
+
+* Q1: Content-based filtering v.s. collaborative filtering
+* Q2: Code collaborative filtering from scratch. How can you use it for content-based filtering?
+* Q3: What does normalization mean to collaborative filtering? Is it necessary? Why?
+* Q4: Do you think every input in the distance measurement should have the same weight? If not, how would you weight them differently?
+* Q5: Please come up with a toy example and hand calculates collaborative filtering results.
+* Q6: Please come up with a toy example and hand calculates evaluation metrics. 
