@@ -27,9 +27,20 @@ Please read the above blog post before the first class. Explain the below concep
 ***
 # Additional discussion points
 
-* Q1: Content-based filtering v.s. collaborative filtering
-* Q2: Code collaborative filtering from scratch. How can you use it for content-based filtering?
-* Q3: What does normalization mean to collaborative filtering? Is it necessary? Why?
-* Q4: Do you think every input in the distance measurement should have the same weight? If not, how would you weight them differently?
-* Q5: Please come up with a toy example and hand calculates collaborative filtering results.
-* Q6: Please come up with a toy example and hand calculates evaluation metrics. 
+1. Content-based filtering v.s. collaborative filtering
+1. What does normalization mean to collaborative filtering? Is it necessary? Why?
+1. Do you think every input in the distance measurement should have the same weight? If not, how would you weight them differently?
+1. Please come up with a toy example and hand calculates collaborative filtering results.
+1. Please come up with a toy example and hand calculates evaluation metrics. 
+1. Code collaborative filtering from scratch. How can you use it for content-based filtering?
+
+***
+# A few more resources
+Using different packages: [Various Implementations of Collaborative Filtering](https://towardsdatascience.com/various-implementations-of-collaborative-filtering-100385c6dfe0)
+Code up a recommender with pandas: [How to build a Simple Recommender System in Python](https://towardsdatascience.com/how-to-build-a-simple-recommender-system-in-python-375093c3fb7d)
+A good series: 
+
+* [Recommender Systems with Python — Part I: Content-Based Filtering](https://heartbeat.fritz.ai/recommender-systems-with-python-part-i-content-based-filtering-5df4940bd831)
+* [Recommender Systems with Python— Part II: Collaborative Filtering (K-Nearest Neighbors Algorithm)](https://heartbeat.fritz.ai/recommender-systems-with-python-part-ii-collaborative-filtering-k-nearest-neighbors-algorithm-c8dcd5fd89b2)
+* [Recommender Systems with Python — Part III: Collaborative Filtering (Singular Value Decomposition)](https://heartbeat.fritz.ai/recommender-systems-with-python-part-iii-collaborative-filtering-singular-value-decomposition-5b5dcb3f242b)
+* How to calculate cosine similarity: [Cosine Similarity between 2 Number Lists](https://stackoverflow.com/questions/18424228/cosine-similarity-between-2-number-lists)
