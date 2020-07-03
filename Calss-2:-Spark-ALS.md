@@ -20,7 +20,7 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 
 ***
 # Please present the answer to the below questions
-1. How is ALS differ from the SGD? (10 minutes)
+1. How is ALS differ from the SVD/SGD/common CFMF? (10 minutes)
 1. What's the difference between implicit and explicit data? How is Spark ALS treating them differently? (10 minutes)
 1. What is cold start problem in recommendation engine? How can you deal with it? (10 minutes)
 1. what are the major functions of the spark ALS API? (10 minutes)
