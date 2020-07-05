@@ -14,6 +14,8 @@
 
 [Large-Scale Parallel Collaborative Filtering for the Netflix Prize](https://endymecy.gitbooks.io/spark-ml-source-analysis/content/%E6%8E%A8%E8%8D%90/papers/Large-scale%20Parallel%20Collaborative%20Filtering%20the%20Netflix%20Prize.pdf)
 
+[Collaborative filtering for implicit feedback datasets](http://yifanhu.net/PUB/cf.pdf)
+
 2. Please prepare the answers to the questions in the next session. 
 Please use slides to convey your ideas when answering the questions. 
 you can find the slides template at the [home page](https://github.com/DS-XL/recommender_materials/wiki/Recommender-Home-Page)
