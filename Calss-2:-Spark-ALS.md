@@ -46,3 +46,7 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 [pyspark in jupyter](https://www.sicara.ai/blog/2017-05-02-get-started-pyspark-jupyter-notebook-3-minutes)
 
 [Create conda environment kernel in jupyter notebook](https://github.com/DS-XL/AI_products_common_practices/wiki/Create-conda-environment-kernel-in-jupyter-notebook)
+
+***
+# Additional question
+1. Why SGD compared to GD?
