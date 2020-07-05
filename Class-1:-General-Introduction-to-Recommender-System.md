@@ -52,3 +52,6 @@ A good series:
 > * [Recommender Systems with Python — Part III: Collaborative Filtering (Singular Value Decomposition)](https://heartbeat.fritz.ai/recommender-systems-with-python-part-iii-collaborative-filtering-singular-value-decomposition-5b5dcb3f242b)
 
 How to calculate cosine similarity: [Cosine Similarity between 2 Number Lists](https://stackoverflow.com/questions/18424228/cosine-similarity-between-2-number-lists)
+
+***
+![image](https://user-images.githubusercontent.com/66924446/86528668-ecb2a780-be6f-11ea-8fd6-2f059a71f011.png)
