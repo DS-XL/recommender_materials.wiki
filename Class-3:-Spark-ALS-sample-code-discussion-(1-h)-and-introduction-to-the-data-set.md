@@ -8,6 +8,6 @@
 We will start with the [Retailrocket](https://www.kaggle.com/retailrocket/ecommerce-dataset) data. This is an implicit data set. 
 > What does implicit mean?
 
-# In-class discussion
+# Please present the answer to the below questions
 1. Explore the intermediate capstone project data using Spark
 1. Explore the Retailrocket data set using Spark (stretch goal. we will repeat this for class 4 prep.)
