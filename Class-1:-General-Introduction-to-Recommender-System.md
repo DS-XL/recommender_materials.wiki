@@ -54,4 +54,13 @@ A good series:
 How to calculate cosine similarity: [Cosine Similarity between 2 Number Lists](https://stackoverflow.com/questions/18424228/cosine-similarity-between-2-number-lists)
 
 ***
+Excercise:
+1. Convert the pictures below into item characters
+1. Write Calculation of cosine similarity
+1. Use cosine similarity for the recommendation
+1. Evaluate your results and improve your algorithm
 ![image](https://user-images.githubusercontent.com/66924446/86528668-ecb2a780-be6f-11ea-8fd6-2f059a71f011.png)
+![image](https://user-images.githubusercontent.com/66924446/86528685-0d7afd00-be70-11ea-8171-533b91230255.png)
+![image](https://user-images.githubusercontent.com/66924446/86528698-21befa00-be70-11ea-8d48-ba12a78d86ec.png)
+![image](https://user-images.githubusercontent.com/66924446/86528709-37342400-be70-11ea-9f73-2b8c1d27bf09.png)
+![image](https://user-images.githubusercontent.com/66924446/86528712-431fe600-be70-11ea-8029-2c439d19a05b.png)
