@@ -59,6 +59,7 @@ Excercise:
 1. Write Calculation of cosine similarity
 1. Use cosine similarity for the recommendation
 1. Evaluate your results and improve your algorithm
+
 ![image](https://user-images.githubusercontent.com/66924446/86528668-ecb2a780-be6f-11ea-8fd6-2f059a71f011.png)
 ![image](https://user-images.githubusercontent.com/66924446/86528685-0d7afd00-be70-11ea-8171-533b91230255.png)
 ![image](https://user-images.githubusercontent.com/66924446/86528698-21befa00-be70-11ea-8d48-ba12a78d86ec.png)
