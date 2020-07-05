@@ -28,8 +28,9 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 1. what are the major functions of the spark ALS API? (10 minutes)
 1. One noteworthy point about spark ALS not included in the above questions. (5 minutes x 4)
 
-![image](https://user-images.githubusercontent.com/66924446/86528362-d6efb300-be6c-11ea-9c92-05093e808f9f.png)
+![image](https://user-images.githubusercontent.com/66924446/86528501-21bdfa80-be6e-11ea-85cd-9c4802b28273.png)
 
+![image](https://user-images.githubusercontent.com/66924446/86528508-4914c780-be6e-11ea-9943-d2f32474952c.png)
 
 ***
 # Spark installation
