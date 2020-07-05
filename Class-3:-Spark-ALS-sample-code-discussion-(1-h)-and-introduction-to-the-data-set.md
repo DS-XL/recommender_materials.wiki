@@ -9,5 +9,6 @@ We will start with the [Retailrocket](https://www.kaggle.com/retailrocket/ecomme
 > What does implicit mean?
 
 # Please present the answer to the below questions
-1. Explore the intermediate capstone project data using Spark
-1. Explore the Retailrocket data set using Spark (stretch goal. we will repeat this for class 4 prep.)
+1. Explore the intermediate-level capstone project data using Spark
+1. Explore the Retailrocket data set using Spark 
+1. Try Spark ALS on the Retailrocket data (stretch goal. we will repeat this for class 4 prep.)
