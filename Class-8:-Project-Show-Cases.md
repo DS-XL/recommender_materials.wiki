@@ -1,5 +1,11 @@
 # What you should do before the class
-Prepare your presentation. Make sure everybody's everything works with gotomeeting.
+1. Prepare your presentation. Make sure everybody's everything works with gotomeeting.
+1. Each group please document the below artifacts and PR to the feature branch. 
+   1. The PPT
+   1. A final report in blog-style in .md format. Name it "recommender_year_month_groupxx.md 
+   1. Well documented and well-cleaned code. 
+   1. Contribution list
+
 
 # Class content
 1. Presentations: 12 groups, 10 minutes each. 8 minutes presentation; 2 minutes question session. 
