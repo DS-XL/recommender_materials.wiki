@@ -1,0 +1,9 @@
+# What you should do before the class
+1. Develop a recommendation engine using [Retailrocket](https://www.kaggle.com/retailrocket/ecommerce-dataset)
+1. Evaluate your model performance with P@K, R@K, and NDCG.
+
+# Class content
+1. Presentation: Present your result of the Retailroket data.
+1. Excercise: discuss how to evaluate familiarity, novelty, and diversity. (Optional) Code the function in python or spark.
+1. Discussion: How can you improve your model. 
+
