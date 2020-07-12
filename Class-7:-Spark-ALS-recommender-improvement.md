@@ -7,6 +7,7 @@
 1. Presentation: Your model improvement plan and results
 1. Discussion: presentation in next class
    > 1. Which topic you would like to present? 
+
         > 1. Content-based recommender
         > 1. Spark ALS based recommender
    > 1. Outline of your presentation. 
