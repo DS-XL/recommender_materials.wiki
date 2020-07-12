@@ -47,6 +47,11 @@ you can find the slides template at the [home page](https://github.com/DS-XL/rec
 
 [Create conda environment kernel in jupyter notebook](https://github.com/DS-XL/AI_products_common_practices/wiki/Create-conda-environment-kernel-in-jupyter-notebook)
 
+# Install Spark in Docker Container
+For people who have difficulties installing spark on windows, please try to see whether this can solve your problem.
+
+[Quick-start Apache Spark Environment Using Docker Containers](http://maxmelnick.com/2016/06/04/spark-docker.html) 
+
 ***
 # Additional question
 1. Why SGD compared to GD?
