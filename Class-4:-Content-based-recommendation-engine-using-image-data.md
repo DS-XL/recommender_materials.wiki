@@ -20,6 +20,8 @@
 
 [OpenCV basics](https://www.pyimagesearch.com/2014/01/20/basic-image-manipulations-in-python-and-opencv-resizing-scaling-rotating-and-cropping/)
 
+[pip install opencv](https://pypi.org/project/opencv-python/)
+
 
 
 
