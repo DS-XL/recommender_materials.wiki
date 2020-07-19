@@ -13,6 +13,14 @@
 4. Exercise: Please go to [MeetFresh Website](https://www.meetfresh.us/) to download the pictures of their products. Create manual features based on the pictures. Apply your content-based recommender code to this new dataset.
 
 
+***
+# Additional resources
+
+[OpenCV Website](https://opencv.org/)
+
+[OpenCV basics](https://www.pyimagesearch.com/2014/01/20/basic-image-manipulations-in-python-and-opencv-resizing-scaling-rotating-and-cropping/)
+
+
 
 
 
