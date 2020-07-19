@@ -8,7 +8,7 @@ Finish all the exercise of the [Shirt Exercise](https://github.com/DS-XL/recomme
 1. Excercise: develop content-based recommender code for MeetFresh.
    > Note that there are two parts of it:
    > 1. Similarity Measurement
-   > 1. Based on users' purchasing history, come up with the recommendation according to content-based item-item similarity.
-1. (Optional) Excercise: if you never used PAC in the content-based recommender, try that. Anything suprising about the PCA result? Any improvement to your model?
+   > 1. Based on users' profiles, come up with the recommendation according to content-based user-item similarity.
+1. (Optional) Excercise: if you never used PAC in the content-based recommender, try that. Anything surprising about the PCA result? Any improvement to your model?
 1. Discussion: How to evaluate the performance of the recommender?
 1. (Optional) Exercise: if you still have time, discuss and try to improve your recommender.  
