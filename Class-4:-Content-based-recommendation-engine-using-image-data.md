@@ -11,6 +11,8 @@
 2. Presentation: Present your methodology and experiment results of images to number conversion. 
 3. Exercise: use the shirts' numerical representation from the image to replace the manually created features in your code. See whether the result makes intuitive sense. Is it better? What if you combine with the two different kinds of features?
 4. Exercise: Please go to [MeetFresh Website](https://www.meetfresh.us/) to download the pictures of their products. Create manual features based on the pictures. Apply your content-based recommender code to this new dataset.
+5. Ad hoc exercise: user profile generation through questionnaire 
+![image](https://user-images.githubusercontent.com/66924446/87884817-859c0380-c9d6-11ea-9ed7-b21ff8748c72.png)
 
 
 ***
