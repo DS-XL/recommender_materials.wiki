@@ -3,7 +3,7 @@ Please discuss with your group about how you would like to proceed with content-
 Finish all the exercise of the [Shirt Exercise](https://github.com/DS-XL/recommender_materials/wiki/Class-1:-General-Introduction-to-Recommender-System#content-based-recommender-excercise).
 
 # Class content
-1. Presentation: Present the final results of your [Shirt Exercise](https://github.com/DS-XL/recommender_materials/wiki/Class-1:-General-Introduction-to-Recommender-System#content-based-recommender-excercise).
+1. Presentation: Present the final results of your [Shirt Exercise](https://github.com/DS-XL/recommender_materials/wiki/Class-1:-General-Introduction-to-Recommender-System#content-based-recommender-excercise) with the image data.
 1. Presentation: Present your plan for the MeetFresh use case.
 1. Excercise: develop content-based recommender code for MeetFresh.
    > Note that there are two parts of it:
