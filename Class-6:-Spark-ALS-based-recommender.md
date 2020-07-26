@@ -7,3 +7,9 @@
 1. Excercise: discuss how to evaluate familiarity, novelty, and diversity. (Optional) Code the function in python or spark.
 1. Discussion: How can you improve your model. 
 
+# Resources
+
+## Spark fundamentals 
+[A good repo to reference](https://github.com/Tara-Su/Spark-with-Python)
+
+[Spark ALS sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
