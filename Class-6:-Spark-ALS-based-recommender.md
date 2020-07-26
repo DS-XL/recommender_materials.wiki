@@ -12,6 +12,7 @@
 ## Spark fundamentals 
 [A good repo to reference](https://github.com/Tara-Su/Spark-with-Python)
 
+## Spark ALS code
 [Spark ALS sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
 
 [Microsoft Recommender Repo](https://github.com/microsoft/recommenders)
