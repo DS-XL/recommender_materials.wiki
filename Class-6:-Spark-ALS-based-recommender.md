@@ -12,6 +12,8 @@
 ## Spark fundamentals 
 [A good repo to reference](https://github.com/Tara-Su/Spark-with-Python)
 
+[Complete Guide on DataFrame Operations in PySpark](https://www.analyticsvidhya.com/blog/2016/10/spark-dataframe-and-operations/)
+
 ## Spark ALS code
 [Spark ALS sample code](http://www.learnbymarketing.com/644/recsys-pyspark-als/)
 
