@@ -21,6 +21,6 @@
 # Rubrics 
 1. Clearly stated business goal and value. (you can come up with this. not predefined by me)
 1. Clear yet succinct walkthrough of methodology and techniques. Including data treatment, modeling, and evaluation. 
-1. >1 meaningful results and >2 discussion points
+1. />1 meaningful results and >2 discussion points
 1. Rational next steps
 1. Coherent tie-back the results and next step to the business goal and value.
