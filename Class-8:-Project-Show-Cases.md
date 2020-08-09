@@ -17,3 +17,10 @@
    * You can't vote for your own group. 
    * The group with the highest vote will be the winning group, who will receive a dedicated coaching session.
    * If there is a tie for the first place, the winning group will be randomly selected among the top 1s.
+
+# Rubrics 
+1. Clearly stated business goal and value. (you can come up with this. not predefined by me)
+1. Clear yet succinct walkthrough of methodology and techniques. Including data treatment, modeling, and evaluation. 
+1. >1 meaningful results and >2 discussion points
+1. Rational next steps
+1. Coherent tie-back the results and next step to the business goal and value.
