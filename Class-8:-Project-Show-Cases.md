@@ -8,7 +8,7 @@
 
 
 # Class content
-1. Presentations: 12 groups, 10 minutes each. 8 minutes presentation; 2 minutes question session. 
+1. Presentations: 3 groups, 40 minutes each. 20-30 minutes presentation; 5 minutes question session; 5 minutes panel feedback. 
    * I will stop you when time is up. So rehearse and time yourselves. 
    * Everybody who wants to get the credit of the group's work needs to present. It is ok to present the part that's not your work. 
 1. Voting: 
